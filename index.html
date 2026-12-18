@@ -3,344 +3,369 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Austra Housing Añelo</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23172B35'/%3E%3Cg transform='translate(58 106)'%3E%3Cpolygon points='150,0 245,0 395,300 305,300 197,92 95,300 0,300' fill='%23F4F3EF'/%3E%3Cpolygon points='196,168 264,300 128,300' fill='%23D0B18A'/%3E%3C/g%3E%3C/svg%3E">
-<meta name="description" content="Austra Housing: alojamiento corporativo en Añelo. Viandas para empresas por Franz y Peppone.">
-<meta name="theme-color" content="#172B35">
+<title>Austra Housing · Alojamiento para empresas en Añelo</title>
+<meta name="claude:search" content="Sitio web de Austra Housing con cinco complejos de alquiler mensual para empresas en Añelo. Muestra disponibilidad por departamento, precios, fotos, un armador de consulta que calcula el costo mensual y arma el mensaje de WhatsApp, ubicación de cada complejo y preguntas frecuentes. Estética negro, hueso y cobre con letras con sombra.">
+<meta name="description" content="Departamentos y casas equipados para el personal de tu empresa en Añelo, Neuquén. Alquiler mensual, 5 complejos, limpieza y viandas opcionales. Grupo Austra, desde 1989.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Austra Housing">
+<meta property="og:title" content="Austra Housing · Alojamiento para empresas en Añelo">
+<meta property="og:description" content="5 complejos en Añelo con alquiler mensual para equipos de trabajo. Limpieza y viandas opcionales.">
+<meta property="og:url" content="https://austrahousing.com.ar/">
+<meta property="og:image" content="https://austrahousing.com.ar/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Austra Housing","description":"Alojamiento corporativo con alquiler mensual en Añelo, Neuquén.","url":"https://austrahousing.com.ar/","telephone":"+54 9 11 2388-3373","email":"austrahousing@gmail.com","image":"https://austrahousing.com.ar/img/og.jpg","address":{"@type":"PostalAddress","addressLocality":"Añelo","addressRegion":"Neuquén","addressCountry":"AR"},"parentOrganization":{"@type":"Organization","name":"Grupo Austra","foundingDate":"1989"}}
+</script>
 <style>
-/* Identidad Austra Housing: navy 45 %, ivory 25 %, slate 15 %, sand 10 %, sage 5 %. Manrope para títulos, Inter para texto.
-   Diseño de un solo tema (la marca es navy + ivory), con todos los colores explícitos. Pensado primero para celular. */
+/* Sistema de marca Grupo Austra v1: 70 % negro y hueso/blanco, 20 % gris, máximo 10 % cobre (acento de Austra Housing).
+   Montserrat Bold/ExtraBold en mayúsculas para títulos; letra con sombra solo en títulos grandes. Pensado primero para celular. */
 :root{
-  --navy:#172B35; --slate:#354B55; --sand:#D0B18A; --ivory:#F4F3EF; --sage:#64766E;
-  --white:#FFFFFF; --ink:#172B35; --muted:#5A6A72; --line:#DEDBD3; --line-dark:#2C424D;
-  --navy-muted:#A9B6BC; --sand-deep:#9C7A4F;
-  --ok:#3F6B58; --ok-bg:#E3ECE6; --busy:#7A858A; --busy-bg:#ECEAE4;
-  --wa:#2E7D57;
-  --display:"Manrope","Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
-  --body:"Inter","Segoe UI",Helvetica,Arial,sans-serif;
+  --negro:#111111; --blanco:#FFFFFF; --hueso:#F3EEE4; --gris:#6B6B6B; --cobre:#A6542B;
+  --tinta:#111111; --suave:#5C5C5C; --linea:#DCD5C7; --hueso2:#EAE3D5; --gris-claro:#B9B9B9;
+  --ok:#2F6B3A; --ok-bg:#E2ECDF; --busy:#6B6B6B; --busy-bg:#E6E1D6;
+  --wa:#1F7A4A;
+  --f:"Montserrat","Segoe UI",Helvetica,Arial,sans-serif;
   --max:1180px; --barh:64px;
   color-scheme:light;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;overflow-x:hidden;padding-bottom:calc(var(--barh) + env(safe-area-inset-bottom,0px))}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ivory)}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--hueso);color:var(--tinta);font-family:var(--f);font-size:16px;line-height:1.55;overflow-x:hidden;padding-bottom:calc(var(--barh) + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--hueso)}
 a{color:inherit}
 img,video,svg{max-width:100%}
-:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+:focus-visible{outline:3px solid var(--cobre);outline-offset:2px}
 .wrap{max-width:var(--max);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,7.4vw,46px)}
-.eyebrow{font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sand-deep)}
-.navy .eyebrow{color:var(--sand)}
+h1,h2,h3{font-family:var(--f);font-weight:800;line-height:1.05;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance;margin:0}
+/* Letra con sombra: contorno desplazado, como el nombre de Franz y Peppone */
+.sombra{color:var(--hueso);-webkit-text-stroke:1.6px var(--negro);text-shadow:3px 3px 0 var(--negro);paint-order:stroke fill}
+.sombra-neg{color:var(--negro);-webkit-text-stroke:1.4px var(--blanco);text-shadow:3px 3px 0 var(--blanco);paint-order:stroke fill}
+h2{font-size:clamp(30px,8vw,48px)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gris)}
+.oscuro .eyebrow{color:var(--gris-claro)}
 .tab{font-variant-numeric:tabular-nums}
-
-/* Marca */
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
-.brand svg{height:30px;width:auto;flex:none}
-.brand .wm{display:flex;flex-direction:column;line-height:1}
-.brand .wm b{font:800 19px/1 var(--display);letter-spacing:.16em}
-.brand .wm span{font:700 8.5px/1 var(--display);letter-spacing:.42em;color:var(--sand-deep);margin-top:4px}
-.mk-a{fill:currentColor}.mk-t{fill:var(--sand)}
+/* Doble línea con estrella (estructura de los logos del grupo) */
+.regla{display:flex;align-items:center;gap:12px;color:var(--negro)}
+.regla::before,.regla::after{content:"";flex:1;height:2px;background:currentColor}
+.regla svg{width:18px;height:18px;flex:none}
 
 /* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;background:var(--navy);color:var(--ivory);border:0;border-radius:4px;padding:12px 20px;font:600 15.5px/1.1 var(--display);text-decoration:none;cursor:pointer;text-align:center;transition:filter .15s}
-.btn:hover{filter:brightness(1.15)}
-.btn.sand{background:var(--sand);color:var(--navy)}
-.btn.sand:hover{filter:brightness(1.06)}
-.btn.ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
-.navy .btn.ghost{color:var(--ivory);box-shadow:inset 0 0 0 1.5px rgba(244,243,239,.45)}
-.btn.wa{background:var(--wa);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;background:var(--negro);color:var(--blanco);border:0;border-radius:2px;padding:12px 20px;font:700 14px/1.1 var(--f);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;text-align:center;transition:filter .15s}
+.btn:hover{filter:brightness(1.25)}
+.btn.cobre{background:var(--cobre);color:var(--blanco)}
+.btn.cobre:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--negro);box-shadow:inset 0 0 0 2px var(--negro)}
+.oscuro .btn.ghost{color:var(--blanco);box-shadow:inset 0 0 0 2px var(--blanco)}
+.btn.wa{background:var(--wa);color:var(--blanco)}
 .btn svg{width:19px;height:19px;flex:none}
 
 /* Header */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--ivory);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;gap:16px;min-height:60px;padding-block:8px}
-nav.main{display:none;gap:26px;margin-left:auto;font:600 14.5px var(--display)}
-nav.main a{text-decoration:none;color:var(--muted)}
-nav.main a:hover{color:var(--navy)}
-header .btn{margin-left:auto;min-height:40px;padding:9px 14px;font-size:14px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hueso);border-bottom:2px solid var(--negro)}
+header.top .wrap{display:flex;align-items:center;gap:14px;min-height:62px;padding-block:8px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca img{width:42px;height:42px;display:block}
+.marca span{display:flex;flex-direction:column;line-height:1}
+.marca small{font:700 9px/1 var(--f);letter-spacing:.32em;color:var(--gris)}
+.marca b{font:800 17px/1 var(--f);letter-spacing:.12em;margin-top:3px}
+nav.main{display:none;gap:24px;margin-left:auto;font:700 12.5px var(--f);letter-spacing:.12em;text-transform:uppercase}
+nav.main a{text-decoration:none;color:var(--suave)}
+nav.main a:hover{color:var(--negro)}
+header .btn{margin-left:auto;min-height:40px;padding:9px 14px;font-size:12px}
 
 /* Barra fija celular */
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--navy);padding:8px max(12px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));display:flex;gap:8px}
-.mbar .btn{flex:1;min-height:46px;font-size:15px;padding:10px 12px}
-.mbar .btn.ghost{flex:0 0 auto}
-
-/* Bandas */
-.navy{background:var(--navy);color:var(--ivory)}
-.navy p{color:var(--navy-muted)}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--negro);padding:8px max(12px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));display:flex;gap:8px}
+.mbar .btn{flex:1;min-height:46px;font-size:12.5px;padding:10px 12px}
+.mbar .btn.ghost{flex:0 0 auto;color:var(--blanco);box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
 
 /* Hero */
-.hero{padding-block:36px 40px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-60px;bottom:-40px;width:340px;height:260px;background:var(--slate);opacity:.35;clip-path:polygon(38% 0,62% 0,100% 100%,76% 100%,50% 31%,24% 100%,0 100%);pointer-events:none}
-.hero .wrap{position:relative;z-index:1}
-.hero-grid{display:grid;gap:30px}
-.hero h1{font-size:clamp(36px,9.6vw,64px);margin:14px 0 0;color:var(--ivory)}
-.hero h1 em{font-style:normal;color:var(--sand)}
-.hero .lede{font-size:17px;margin:16px 0 22px;max-width:52ch}
+.hero{padding-block:32px 40px}
+.hero-grid{display:grid;gap:32px}
+.hero-logo{width:min(250px,64%);height:auto;display:block}
+.hero h1{font-size:clamp(40px,11vw,78px);margin:22px 0 0}
+.hero .lede{font-size:17px;margin:18px 0 24px;max-width:50ch;color:var(--suave)}
 .hero .ctas{display:grid;gap:10px}
-.tagline{margin-top:24px;font:500 13px var(--display);letter-spacing:.24em;color:var(--navy-muted)}
 
-.board{background:var(--ivory);color:var(--ink);border-radius:6px;overflow:hidden;box-shadow:0 20px 40px -24px rgba(0,0,0,.6)}
-.board-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px;border-bottom:1px solid var(--line)}
-.board-title{font:700 18px/1.1 var(--display)}
-.board-head small{display:block;margin-top:4px;color:var(--muted);font-size:13px}
+.board{background:var(--blanco);border:2px solid var(--negro);box-shadow:6px 6px 0 var(--negro)}
+.board-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px;border-bottom:2px solid var(--negro);background:var(--negro);color:var(--blanco)}
+.board-title{font:800 17px/1.1 var(--f);letter-spacing:.1em;text-transform:uppercase}
+.board-head small{display:block;margin-top:4px;color:var(--gris-claro);font-size:12.5px}
 .board-num{text-align:right}
-.board-num strong{display:block;font:800 40px/.9 var(--display);color:var(--ok)}
-.board-num small{font-size:12px;color:var(--muted)}
-.brow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 16px;border-bottom:1px solid var(--line);text-decoration:none}
-.brow:hover{background:var(--white)}
-.brow b{display:block;font:700 15.5px var(--display)}
-.brow small{display:block;color:var(--muted);font-size:13px}
+.board-num strong{display:block;font:800 40px/.9 var(--f);color:var(--blanco)}
+.board-num small{font-size:12px}
+.brow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--linea);text-decoration:none}
+.brow:hover{background:var(--hueso)}
+.brow b{display:block;font:700 15px var(--f)}
+.brow small{display:block;color:var(--suave);font-size:13px}
 .dots{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;max-width:50%}
-.dot{display:inline-block;min-width:24px;height:24px;text-align:center;border-radius:3px;font:600 11.5px/24px var(--display)}
-.dot.free{background:var(--ok);color:#fff}
+.dot{display:inline-block;min-width:24px;height:24px;text-align:center;border-radius:2px;font:700 11.5px/24px var(--f)}
+.dot.free{background:var(--cobre);color:#fff}
 .dot.busy{background:var(--busy-bg);color:var(--busy)}
-.board-foot{padding:10px 16px;font-size:12.5px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+.board-foot{padding:10px 16px;font-size:12.5px;color:var(--suave);display:flex;gap:14px;flex-wrap:wrap}
 .board-foot span{display:inline-flex;align-items:center;gap:6px}
 .board-foot .dot{min-width:11px;height:11px}
 
 /* Pilares */
-.pillars{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);background:var(--white)}
-.pillars div{padding:18px 16px;display:flex;flex-direction:column;gap:8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.pillars div:nth-child(2n){border-right:0}
-.pillars svg{width:26px;height:26px;stroke:var(--slate);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.pillars b{font:700 14.5px/1.25 var(--display)}
-.pillars span{font-size:13.5px;color:var(--muted);line-height:1.4}
+.pilares{background:var(--negro);color:var(--blanco)}
+.pilares .wrap{display:grid;grid-template-columns:1fr 1fr}
+.pilares div.p{padding:20px 12px 20px 0;display:flex;flex-direction:column;gap:6px;border-bottom:1px solid #2B2B2B}
+.pilares div.p:nth-child(2n){padding-left:16px;border-left:1px solid #2B2B2B}
+.pilares b{font:800 14px/1.25 var(--f);letter-spacing:.06em;text-transform:uppercase}
+.pilares span{font-size:13.5px;color:var(--gris-claro);line-height:1.45}
 
 /* Secciones */
-section{padding-block:48px}
-.sec-head{display:grid;gap:16px;margin-bottom:24px}
+section{padding-block:52px}
+.sec-head{display:grid;gap:16px;margin-bottom:26px}
 .sec-head h2{margin-top:10px}
-.sec-head p{color:var(--muted);margin:10px 0 0;max-width:56ch}
+.sec-head p{color:var(--suave);margin:12px 0 0;max-width:58ch}
 .filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));padding-block:2px}
 .filters::-webkit-scrollbar{display:none}
-.chip{flex:none;border:1.5px solid var(--line);background:var(--white);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px/1 var(--display);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--navy);color:var(--ivory);border-color:var(--navy)}
+.chip{flex:none;border:2px solid var(--negro);background:transparent;color:var(--negro);border-radius:999px;padding:8px 15px;font:700 12.5px/1 var(--f);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--negro);color:var(--blanco)}
 
 /* Fichas */
-.complejos{display:grid;gap:22px}
-.ficha{background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:grid}
+.complejos{display:grid;gap:24px}
+.ficha{background:var(--blanco);border:2px solid var(--negro);display:grid;overflow:hidden}
 .car{position:relative;min-width:0;background:var(--busy-bg)}
 .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .slides::-webkit-scrollbar{display:none}
 .slides button{flex:0 0 100%;scroll-snap-align:start;border:0;padding:0;background:none;cursor:zoom-in;display:block}
 .slides img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.car .count{position:absolute;right:10px;top:10px;background:rgba(23,43,53,.8);color:#fff;font:600 12px var(--display);padding:5px 9px;border-radius:999px;pointer-events:none}
-.car .arr{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(244,243,239,.92);color:var(--navy);font:600 22px/1 var(--body);cursor:pointer;display:none;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.car .count{position:absolute;right:10px;top:10px;background:rgba(17,17,17,.85);color:#fff;font:700 12px var(--f);padding:5px 9px;border-radius:999px;pointer-events:none}
+.car .arr{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:2px solid var(--negro);background:var(--blanco);color:var(--negro);font:700 22px/1 var(--f);cursor:pointer;display:none}
 .car .arr.l{left:10px}.car .arr.r{right:10px}
 .car .pips{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px;pointer-events:none}
 .car .pips i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55)}
 .car .pips i.on{background:#fff}
-.car .zona-tag{position:absolute;left:10px;top:10px;background:var(--ivory);color:var(--navy);font:700 11px var(--display);letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;border-radius:3px;pointer-events:none}
-.info{padding:18px 16px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.car .zona-tag{position:absolute;left:10px;top:10px;background:var(--negro);color:var(--blanco);font:700 11px var(--f);letter-spacing:.16em;text-transform:uppercase;padding:6px 9px;pointer-events:none}
+.info{padding:20px 16px;display:flex;flex-direction:column;gap:16px;min-width:0}
 .info-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .info h3{font-size:28px}
-.zona{font-size:13.5px;color:var(--muted);margin-top:4px}
-.estado{font:700 12.5px/1 var(--display);padding:7px 10px;border-radius:999px;white-space:nowrap}
-.estado.free{background:var(--ok-bg);color:var(--ok)}
+.zona{font-size:13.5px;color:var(--suave);margin-top:5px}
+.maplink{color:var(--cobre);font-weight:700;text-decoration:none;border-bottom:2px solid var(--cobre);white-space:nowrap}
+.estado{font:700 11.5px/1 var(--f);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;white-space:nowrap}
+.estado.free{background:var(--cobre);color:#fff}
 .estado.busy{background:var(--busy-bg);color:var(--busy)}
-.precio{display:grid;gap:8px;padding:14px;background:var(--ivory);border-radius:4px;border-left:3px solid var(--sand)}
+.precio{display:grid;gap:8px;padding:14px;background:var(--hueso);border:1px solid var(--linea)}
 .prow{display:flex;align-items:baseline;justify-content:space-between;gap:4px 10px;flex-wrap:wrap}
-.prow .p{font:800 28px/1 var(--display);letter-spacing:-.01em}
-.prow .p small{font:600 14px var(--body);color:var(--muted);margin-left:4px;letter-spacing:0}
-.prow .t{font-size:13.5px;color:var(--muted)}
-.precio .luz{font-size:13px;color:var(--muted)}
+.prow .p{font:800 28px/1 var(--f)}
+.prow .p small{font:600 13px var(--f);color:var(--suave);margin-left:4px}
+.prow .t{font-size:13px;color:var(--suave)}
+.precio .luz{font-size:12.5px;color:var(--suave)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr)}
-.stats div{padding:2px 0 2px 10px;display:flex;flex-direction:column;gap:3px;border-left:1px solid var(--line);min-width:0}
+.stats div{padding:2px 0 2px 10px;display:flex;flex-direction:column;gap:3px;border-left:1px solid var(--linea);min-width:0}
 .stats div:first-child{padding-left:0;border-left:0}
-.stats b{font:700 22px/1 var(--display)}
-.stats span{font-size:12px;color:var(--muted)}
+.stats b{font:800 22px/1 var(--f)}
+.stats span{font-size:12px;color:var(--suave)}
 .unidades{display:flex;flex-wrap:wrap;gap:6px}
-.u{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:4px;padding:5px 9px 5px 5px;font-size:13.5px}
-.u.free{border-color:var(--ok);color:var(--ok);font-weight:600}
-.lbl{margin:0 0 8px;font:700 11px/1.2 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-details.esp{border-top:1px solid var(--line);padding-top:2px}
-details.esp summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:46px;font:600 15px var(--display)}
+.u{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--linea);padding:5px 9px 5px 5px;font-size:13px}
+.u.free{border-color:var(--cobre);color:var(--cobre);font-weight:700}
+.lbl{margin:0 0 8px;font:700 11px/1.2 var(--f);letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
+details.esp{border-top:1px solid var(--linea);padding-top:2px}
+details.esp summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:46px;font:700 13px var(--f);letter-spacing:.08em;text-transform:uppercase}
 details.esp summary::-webkit-details-marker{display:none}
-details.esp summary::after{content:"+";font:400 24px/1 var(--body);color:var(--sand-deep)}
+details.esp summary::after{content:"+";font:400 24px/1 var(--f);color:var(--cobre)}
 details.esp[open] summary::after{content:"–"}
 .cols{display:grid;gap:18px;padding-bottom:4px}
 .cols ul{margin:0;padding:0;list-style:none;font-size:14.5px}
 .cols li{padding:3px 0 3px 16px;position:relative}
-.cols li::before{content:"";position:absolute;left:0;top:.62em;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:7px solid var(--sand)}
+.cols li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--negro);transform:rotate(45deg) scale(.7)}
 dl.tec{margin:0;display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:14.5px}
-dl.tec dt{color:var(--muted)}
-dl.tec dd{margin:0;font-weight:600}
-.highlight{color:var(--sage)}
-.ficha-cta{display:grid}
+dl.tec dt{color:var(--suave)}
+dl.tec dd{margin:0;font-weight:700}
+.ficha-cta{display:grid;gap:8px}
 
-/* Viandas */
-.slate{background:var(--slate);color:var(--ivory)}
-.slate p{color:#C7D0D4}
-.slate .eyebrow{color:var(--sand)}
-.cobrand{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px;padding-bottom:20px;border-bottom:1px solid rgba(244,243,239,.18)}
-.cobrand .brand{color:var(--ivory)}
-.cobrand .brand svg{height:24px}
-.cobrand .brand .wm b{font-size:15px}
-.cobrand .brand .wm span{color:var(--sand)}
-.cobrand .x{font:500 18px var(--display);color:var(--sand)}
-.cobrand img{height:44px;width:auto}
+/* Armador */
+.armador{background:var(--blanco);border:2px solid var(--negro);box-shadow:6px 6px 0 var(--negro);display:grid}
+.arm-form{padding:22px 18px;display:grid;gap:16px;border-bottom:2px solid var(--negro)}
+.arm-res{padding:22px 18px;display:flex;flex-direction:column;gap:14px;background:var(--hueso)}
+label{display:flex;flex-direction:column;gap:6px;font:700 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--suave)}
+input,select,textarea{font:500 16px var(--f);color:var(--tinta);background:var(--blanco);border:2px solid var(--negro);border-radius:2px;padding:11px 12px;width:100%;min-height:48px}
+textarea{min-height:90px;resize:vertical}
+.stepper{display:flex;align-items:stretch;border:2px solid var(--negro);width:max-content}
+.stepper button{width:48px;border:0;background:var(--negro);color:var(--blanco);font:700 22px/1 var(--f);cursor:pointer}
+.stepper output{min-width:64px;display:flex;align-items:center;justify-content:center;font:800 22px var(--f);background:var(--blanco)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+fieldset{border:0;padding:0;margin:0;display:flex;gap:8px;flex-wrap:wrap}
+legend{font:700 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--suave);margin-bottom:6px;padding:0}
+.seg{position:relative;flex-direction:row}
+.seg input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;pointer-events:none}
+.seg span{display:inline-block;border:2px solid var(--negro);background:var(--blanco);padding:10px 14px;font:700 12.5px/1 var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--negro);cursor:pointer}
+.seg input:checked+span{background:var(--negro);color:var(--blanco)}
+.seg input:focus-visible+span{outline:3px solid var(--cobre);outline-offset:2px}
+.res-total{font:800 34px/1 var(--f)}
+.res-total small{font:600 14px var(--f);color:var(--suave);margin-left:4px}
+.res-list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.res-list li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;background:var(--blanco);border:1px solid var(--linea);font-size:14.5px}
+.res-list li b{font-weight:700}
+.res-nota{font-size:13.5px;color:var(--suave);margin:0}
+.aviso{padding:12px 14px;border:2px solid var(--cobre);background:var(--blanco);font-size:14.5px;margin:0}
+
+/* Empresas */
+.emp-grid{display:grid;gap:14px}
+.emp{background:var(--blanco);border:1px solid var(--linea);padding:20px;display:flex;flex-direction:column;gap:6px}
+.emp h3{font-size:16px;letter-spacing:.06em}
+.emp p{margin:0;color:var(--suave);font-size:14.5px}
+.pasos{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:p}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.pasos li::before{content:counter(p);display:flex;align-items:center;justify-content:center;width:52px;height:52px;background:var(--negro);color:var(--blanco);font:800 22px var(--f)}
+.pasos b{display:block;font:800 15px var(--f);letter-spacing:.05em;text-transform:uppercase}
+.pasos span{font-size:14.5px;color:var(--suave)}
+
+/* Ubicaciones */
+.ubic{display:grid;gap:14px}
+.ub{background:var(--blanco);border:2px solid var(--negro);display:grid;grid-template-columns:110px 1fr}
+.ub img{width:110px;height:100%;min-height:120px;object-fit:cover;display:block}
+.ub div{padding:16px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.ub h3{font-size:16px;letter-spacing:.04em}
+.ub p{margin:0;font-size:13.5px;color:var(--suave)}
+.ub a{align-self:flex-start;font:700 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--cobre);text-decoration:none;border-bottom:2px solid var(--cobre);padding-bottom:2px;margin-top:4px}
+
+/* Viandas (solo negro: no se mezclan acentos de marcas) */
+.oscuro{background:var(--negro);color:var(--blanco)}
+.oscuro p{color:var(--gris-claro)}
+.firma{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid #2E2E2E}
+.firma img{height:52px;width:auto}
+.firma span{font:700 12px var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--gris-claro)}
 .vi-grid{display:grid;gap:26px;min-width:0}
 .vi-intro p{max-width:54ch;margin:12px 0 20px}
-.facts{display:grid;gap:1px;background:rgba(244,243,239,.16);border-radius:6px;overflow:hidden}
-.facts div{background:var(--slate);padding:14px 16px}
-.facts b{display:block;font:700 16px var(--display);color:var(--ivory)}
-.facts span{font-size:14px;color:#C7D0D4}
+.facts{display:grid;gap:1px;background:#2E2E2E;border:1px solid #2E2E2E}
+.facts div{background:var(--negro);padding:14px 16px}
+.facts b{display:block;font:800 13.5px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--blanco)}
+.facts span{font-size:14px;color:var(--gris-claro)}
 .vi-media{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));min-width:0}
 .vi-media::-webkit-scrollbar{display:none}
 .vi-media>*{flex:0 0 62%;scroll-snap-align:start}
-.vi-media button{display:block;border:0;padding:0;background:none;cursor:zoom-in;border-radius:4px;overflow:hidden}
-.vi-media img,.vi-media video{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:4px}
-.swipe{font-size:13px;color:#C7D0D4;margin-top:8px}
-.mods{display:grid;gap:12px;margin-top:32px}
-.mod{background:var(--navy);border-radius:6px;padding:18px}
-.mod .eyebrow{font-size:11px}
-.mod h3{font-size:22px;margin-top:6px;color:var(--ivory)}
-.mod p{margin:6px 0 0;font-size:14.5px;color:var(--navy-muted)}
-.empresa{display:grid;gap:24px;margin-top:34px}
-.empresa h3{font-size:21px;margin-bottom:8px;color:var(--ivory)}
-.empresa ul{margin:0;padding:0;list-style:none;font-size:15px;color:#C7D0D4}
-.empresa li{padding:4px 0 4px 16px;position:relative}
-.empresa li::before{content:"";position:absolute;left:0;top:.7em;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:7px solid var(--sand)}
+.vi-media button{display:block;border:0;padding:0;background:none;cursor:zoom-in;overflow:hidden}
+.vi-media img,.vi-media video{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;filter:saturate(.9)}
+.swipe{font-size:13px;color:var(--gris-claro);margin-top:8px}
+.mods{display:grid;gap:12px;margin-top:30px}
+.mod{border:1px solid #3A3A3A;padding:18px}
+.mod h3{font-size:19px;margin-top:4px;color:var(--blanco)}
+.mod p{margin:6px 0 0;font-size:14.5px}
 
-/* Red */
-.red{display:grid;border-top:2px solid var(--navy)}
-.red div{padding:13px 0;border-bottom:1px solid var(--line)}
-.red b{font:700 17px var(--display)}
-.red small{color:var(--muted);font-size:13.5px;margin-left:6px}
-.red p{margin:2px 0 0;color:var(--muted);font-size:14.5px}
-.red .here b{color:var(--navy)}
-.red .here{border-left:3px solid var(--sand);padding-left:12px}
-.red .here strong{color:var(--sand-deep);font-weight:600}
+/* FAQ */
+.faq{display:grid;border-top:2px solid var(--negro)}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;font:700 15.5px/1.35 var(--f)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 26px/1 var(--f);color:var(--cobre);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 16px;color:var(--suave);max-width:70ch}
 
 /* Contacto */
 .contact{display:grid;gap:26px}
-.phone{font:800 clamp(40px,12vw,64px)/1 var(--display);letter-spacing:-.02em;margin:12px 0 16px;user-select:all;color:var(--ivory)}
-.mail{display:inline-block;margin:-4px 0 18px;font:600 17px var(--display);color:var(--sand);text-decoration:none;user-select:all;word-break:break-all}
-.mail:hover{text-decoration:underline}
+.phone{font:800 clamp(40px,12vw,64px)/1 var(--f);margin:14px 0 8px;user-select:all;color:var(--blanco)}
+.mail{display:inline-block;margin:0 0 20px;font:600 16px var(--f);color:var(--blanco);text-decoration:none;border-bottom:2px solid var(--cobre);padding-bottom:2px;word-break:break-all}
 .side .acts{display:grid;grid-template-columns:1fr auto;gap:8px}
-form{background:var(--ivory);color:var(--ink);border-radius:6px;padding:18px 16px;display:grid;gap:14px}
-label{display:flex;flex-direction:column;gap:5px;font:600 13.5px var(--display);color:var(--slate)}
-input,select,textarea{font:400 16px var(--body);color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:4px;padding:12px;width:100%;min-height:48px}
-textarea{min-height:90px;resize:vertical}
-fieldset{border:0;padding:0;margin:0;display:flex;gap:8px;flex-wrap:wrap}
-legend{font:600 13.5px var(--display);color:var(--slate);margin-bottom:6px;padding:0}
-.seg{position:relative}
-.seg input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;pointer-events:none}
-.seg span{display:inline-block;border:1.5px solid var(--line);background:var(--white);border-radius:999px;padding:10px 15px;font:600 14px/1 var(--display);color:var(--ink);cursor:pointer}
-.seg input:checked+span{background:var(--navy);color:var(--ivory);border-color:var(--navy)}
-.seg input:focus-visible+span{outline:3px solid var(--sand);outline-offset:2px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cform{background:var(--hueso);color:var(--tinta);padding:20px 16px;display:grid;gap:14px}
 .form-foot{display:grid;gap:8px}
-.form-foot small{color:var(--muted);font-size:12.5px;text-align:center}
+.form-foot small{color:var(--suave);font-size:12.5px;text-align:center}
 
-footer{background:var(--navy);color:var(--navy-muted);border-top:1px solid var(--line-dark);padding-block:22px;font-size:13.5px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-footer .brand{color:var(--ivory)}
-footer .brand svg{height:22px}
-footer .brand .wm b{font-size:14px}
-footer .brand .wm span{color:var(--sand)}
+footer{background:var(--negro);color:var(--gris-claro);border-top:1px solid #2E2E2E;padding-block:26px;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{height:56px;width:auto}
 
 /* Lightbox */
-.lb{position:fixed;inset:0;z-index:50;background:rgba(15,28,35,.96);display:flex;align-items:center;justify-content:center;padding:calc(60px + env(safe-area-inset-top,0px)) max(8px,env(safe-area-inset-right,0px)) calc(76px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
-.lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:3px}
-.lb button{position:absolute;background:rgba(244,243,239,.14);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font:400 26px/1 var(--body);cursor:pointer}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.96);display:flex;align-items:center;justify-content:center;padding:calc(60px + env(safe-area-inset-top,0px)) max(8px,env(safe-area-inset-right,0px)) calc(76px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font:400 26px/1 var(--f);cursor:pointer}
 .lb .x{top:calc(10px + env(safe-area-inset-top,0px));right:max(10px,env(safe-area-inset-right,0px))}
 .lb .p{left:max(16px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px))}
 .lb .n{right:max(16px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px))}
-.lb .cap{position:absolute;bottom:calc(28px + env(safe-area-inset-bottom,0px));left:70px;right:70px;text-align:center;color:#C7D0D4;font:500 13px var(--display)}
+.lb .cap{position:absolute;bottom:calc(28px + env(safe-area-inset-bottom,0px));left:70px;right:70px;text-align:center;color:#CFCFCF;font:600 13px var(--f)}
 
-/* Tablet y escritorio */
 @media (min-width:700px){
   .hero .ctas{display:flex;flex-wrap:wrap}
-  .pillars{grid-template-columns:repeat(4,1fr)}
-  .pillars div,.pillars div:nth-child(2n){border-right:1px solid var(--line);border-bottom:0}
-  .pillars div:last-child{border-right:0}
+  .pilares .wrap{grid-template-columns:repeat(4,1fr)}
+  .pilares div.p,.pilares div.p:nth-child(2n){padding:24px 18px;border-left:1px solid #2B2B2B;border-bottom:0}
+  .pilares div.p:first-child{border-left:0;padding-left:0}
   .facts{grid-template-columns:1fr 1fr}
   .mods{grid-template-columns:repeat(3,1fr)}
-  .empresa{grid-template-columns:1fr 1fr;gap:40px}
   .cols{grid-template-columns:1fr 1fr;gap:18px 26px}
-  .red{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:24px}
   .vi-media>*{flex-basis:32%}
+  .emp-grid{grid-template-columns:1fr 1fr}
+  .ubic{grid-template-columns:repeat(3,1fr)}
+  .ub{grid-template-columns:1fr}
+  .ub img{width:100%;height:180px}
 }
 @media (min-width:960px){
   body{padding-bottom:0;font-size:16.5px}
   .mbar{display:none}
   nav.main{display:flex}
   header .btn{margin-left:0}
-  .brand svg{height:34px}
-  .brand .wm b{font-size:21px}
-  .hero{padding-block:64px 72px}
-  .hero::after{width:620px;height:470px;right:-80px;bottom:-90px}
-  .hero-grid{grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-  .hero .lede{font-size:18.5px}
-  section{padding-block:72px}
+  .hero{padding-block:56px 72px}
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+  .hero .lede{font-size:18px}
+  section{padding-block:80px}
   .sec-head{grid-template-columns:1fr auto;align-items:end}
   .filters{margin:0;padding:0;flex-wrap:wrap}
   .ficha{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
   .car .arr{display:block}
   .slides,.slides button{height:100%}
-  .slides img{aspect-ratio:auto;height:100%;min-height:460px}
+  .slides img{aspect-ratio:auto;height:100%;min-height:470px}
   .info{padding:28px 30px}
   .info h3{font-size:32px}
+  .armador{grid-template-columns:1fr 1fr}
+  .arm-form{border-bottom:0;border-right:2px solid var(--negro);padding:30px}
+  .arm-res{padding:30px}
+  .emp-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+  .pasos{margin:0}
   .vi-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
   .vi-media{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0;padding:0;overflow:visible}
   .vi-media .vid{grid-row:span 2;grid-column:3}
   .vi-media .vid video{aspect-ratio:auto;height:100%}
   .vi-media .extra{display:none}
   .swipe{display:none}
+  .faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
   .contact{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
-  form{padding:24px}
+  .cform{padding:26px}
 }
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 395 300">
-    <polygon class="mk-a" points="150,0 245,0 395,300 305,300 197,92 95,300 0,300"/>
-    <polygon class="mk-t" points="196,168 264,300 128,300"/>
-  </symbol>
-</svg>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Austra Housing, inicio">
-      <svg viewBox="0 0 395 300"><use href="#mark"/></svg>
-      <span class="wm"><b>AUSTRA</b><span>HOUSING</span></span>
+    <a class="marca" href="#inicio" aria-label="Austra Housing, inicio">
+      <img src="img/sello-96.png" alt="" width="42" height="42">
+      <span><small>AUSTRA</small><b>HOUSING</b></span>
     </a>
     <nav class="main" aria-label="Secciones">
       <a href="#alojamientos">Alojamientos</a>
+      <a href="#empresas">Empresas</a>
       <a href="#viandas">Viandas</a>
-      <a href="#red">Red de locales</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="btn" href="#contacto">Consultar disponibilidad</a>
+    <a class="btn cobre" href="#armador">Consultar</a>
   </div>
 </header>
 
 <main id="inicio">
-  <div class="navy hero">
-    <div class="wrap hero-grid">
+  <div class="wrap hero">
+    <div class="hero-grid">
       <div>
-        <div class="eyebrow">Añelo · Neuquén</div>
-        <h1>Alojamiento corporativo en <em>Añelo</em></h1>
-        <p class="lede">Departamentos equipados para el personal de tu empresa, con alquiler mensual y servicios de limpieza, ropa de cama y viandas opcionales.</p>
+        <img class="hero-logo" src="img/logo-housing-black.png" alt="Austra Housing, desde 1989" width="900" height="552">
+        <h1 class="sombra">Alojamiento para empresas en Añelo</h1>
+        <p class="lede">Departamentos y casas equipados para el personal de tu empresa, con alquiler mensual. Limpieza, ropa de cama y viandas, si las necesitás.</p>
         <div class="ctas">
-          <a class="btn sand" href="#alojamientos">Ver alojamientos</a>
-          <a class="btn ghost" href="#viandas">Viandas para empresas</a>
+          <a class="btn cobre" href="#armador">Armá tu consulta</a>
+          <a class="btn ghost" href="#alojamientos">Ver alojamientos</a>
         </div>
-        <div class="tagline">RELIABLE STAYS. REGIONAL REACH.</div>
       </div>
       <aside class="board" aria-labelledby="board-title">
         <div class="board-head">
           <div>
-            <div class="board-title" id="board-title">Disponibilidad hoy</div>
+            <div class="board-title" id="board-title">Disponibilidad</div>
             <small>Alquiler mensual + luz</small>
           </div>
           <div class="board-num"><strong class="tab" id="free-count">2</strong><small id="free-label">libres de 17</small></div>
@@ -349,17 +374,19 @@ footer .brand .wm span{color:var(--sand)}
         <div class="board-foot">
           <span><i class="dot free"></i>Libre</span>
           <span><i class="dot busy"></i>Alquilado</span>
-          <span>N.º de departamento</span>
+          <span>N.º de depto</span>
         </div>
       </aside>
     </div>
   </div>
 
-  <div class="pillars">
-    <div><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-7h6v7"/></svg><b>Para empresas</b><span>Alquiler mensual, una unidad o el complejo entero.</span></div>
-    <div><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r=".8"/></svg><b>Internet en todos</b><span>Wifi Starlink en Las Casitas.</span></div>
-    <div><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M8 13h3M8 16h6"/></svg><b>Listos para entrar</b><span>Aire frío-calor, cocina equipada y estacionamiento.</span></div>
-    <div><svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M9 7c0-1.5 1-2 1-3.5M13 7c0-1.5 1-2 1-3.5"/></svg><b>Comida resuelta</b><span>Viandas diarias de Franz y Peppone.</span></div>
+  <div class="pilares">
+    <div class="wrap">
+      <div class="p"><b>5 complejos</b><span>17 unidades en la meseta y el casco viejo.</span></div>
+      <div class="p"><b>Contrato mensual</b><span>Con firma digital, sin trámites en persona.</span></div>
+      <div class="p"><b>Listos para entrar</b><span>Aire frío-calor, cocina equipada y estacionamiento.</span></div>
+      <div class="p"><b>Comida resuelta</b><span>Viandas diarias de Franz y Peppone.</span></div>
+    </div>
   </div>
 
   <section id="alojamientos">
@@ -368,11 +395,11 @@ footer .brand .wm span{color:var(--sand)}
         <div>
           <div class="eyebrow">Nuestros alojamientos</div>
           <h2>Cinco complejos en Añelo</h2>
-          <p>Dos en la zona de la meseta y tres en el casco viejo. Todos con camas individuales, una por persona.</p>
+          <p>Todos con camas individuales, una por persona. Tocá una foto para verla grande.</p>
         </div>
         <div class="filters" role="group" aria-label="Filtrar complejos">
           <button class="chip" type="button" data-f="todos" aria-pressed="true">Todos</button>
-          <button class="chip" type="button" data-f="libre" aria-pressed="false">Con disponibilidad</button>
+          <button class="chip" type="button" data-f="libre" aria-pressed="false">Con lugar</button>
           <button class="chip" type="button" data-f="meseta" aria-pressed="false">La Meseta</button>
           <button class="chip" type="button" data-f="casco" aria-pressed="false">Casco viejo</button>
         </div>
@@ -381,21 +408,89 @@ footer .brand .wm span{color:var(--sand)}
     </div>
   </section>
 
-  <section id="viandas" class="slate">
+  <section id="armador" style="padding-top:0">
     <div class="wrap">
-      <div class="cobrand">
-        <span class="brand"><svg viewBox="0 0 395 300"><use href="#mark"/></svg><span class="wm"><b>AUSTRA</b><span>HOUSING</span></span></span>
-        <span class="x">×</span>
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Armá tu consulta</div>
+          <h2>¿Cuántas personas son?</h2>
+          <p>Te mostramos qué tenemos libre hoy para tu equipo y cuánto sale por mes. Después nos mandás todo armado por WhatsApp.</p>
+        </div>
+      </div>
+      <div class="armador">
+        <form class="arm-form" id="arm" novalidate>
+          <div>
+            <div class="lbl" id="lbl-pers">Personas</div>
+            <div class="stepper" role="group" aria-labelledby="lbl-pers">
+              <button type="button" id="p-menos" aria-label="Una persona menos">−</button>
+              <output id="p-val" aria-live="polite">4</output>
+              <button type="button" id="p-mas" aria-label="Una persona más">+</button>
+            </div>
+          </div>
+          <div class="two">
+            <label>Desde<input id="a-desde" placeholder="Ej.: 1/2"></label>
+            <label>Meses<select id="a-meses"><option>1</option><option>2</option><option selected>3</option><option>6</option><option>12</option><option value="más de 12">Más de 12</option></select></label>
+          </div>
+          <fieldset>
+            <legend>Viandas</legend>
+            <label class="seg"><input type="radio" name="vi" value="no" checked><span>No</span></label>
+            <label class="seg"><input type="radio" name="vi" value="Premium"><span>Premium</span></label>
+            <label class="seg"><input type="radio" name="vi" value="Tradicional"><span>Tradicional</span></label>
+          </fieldset>
+          <label>Empresa<input id="a-empresa" autocomplete="organization"></label>
+        </form>
+        <div class="arm-res" aria-live="polite">
+          <div class="lbl">Lo que te podemos ofrecer hoy</div>
+          <div id="res"></div>
+          <a class="btn wa" id="a-send" href="https://wa.me/5491123883373" target="_blank" rel="noopener">Enviar consulta por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="empresas" style="background:var(--blanco);border-block:2px solid var(--negro)">
+    <div class="wrap emp-wrap">
+      <div>
+        <div class="sec-head" style="margin-bottom:22px">
+          <div>
+            <div class="eyebrow">Para empresas</div>
+            <h2>Un solo contacto para todo tu equipo</h2>
+            <p>Alojamos cuadrillas, supervisores y personal rotativo. Vos nos decís cuántos son y desde cuándo, y nosotros resolvemos el resto.</p>
+          </div>
+        </div>
+        <div class="emp-grid">
+          <div class="emp"><h3>Alquiler mensual</h3><p>Pagás un mes por vez, del 1 al 10 de cada mes. Si entran a mitad de mes, se cobra la parte proporcional.</p></div>
+          <div class="emp"><h3>Contrato digital</h3><p>Lo firmás online con firma digital, sin viajar ni imprimir.</p></div>
+          <div class="emp"><h3>Varias unidades</h3><p>Si tu equipo es grande, combinamos departamentos de uno o varios complejos.</p></div>
+          <div class="emp"><h3>Servicios a medida</h3><p>Sumá limpieza, recambio de ropa de cama y viandas según lo que necesite cada equipo.</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow" style="margin-bottom:14px">Cómo es el proceso</div>
+        <ol class="pasos">
+          <li><div><b>Consultás</b><span>Nos escribís con la cantidad de personas y la fecha de ingreso.</span></div></li>
+          <li><div><b>Elegís</b><span>Te pasamos las unidades libres, con fotos y precio final.</span></div></li>
+          <li><div><b>Firmás</b><span>Te mandamos el contrato para firmar online.</span></div></li>
+          <li><div><b>Entran</b><span>Coordinamos la entrega de llaves y el equipo se instala.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="viandas" class="oscuro">
+    <div class="wrap">
+      <div class="firma">
         <img src="img/logo-light.png" alt="Franz y Peppone, desde 1989">
+        <span>Franz y Peppone por Grupo Austra</span>
       </div>
       <div class="vi-grid">
         <div class="vi-intro">
           <div class="eyebrow">Viandas para empresas</div>
-          <h2 style="margin-top:10px">La comida de tu equipo, resuelta todos los días</h2>
-          <p>Desayuno, almuerzo y cena para el personal alojado, bases y oficinas, desde Neuquén capital hasta Añelo y Rincón de los Sauces. Las prepara Franz y Peppone, con producción y personal propios desde 1989. Cada local tiene su carta, así el menú no se repite en la semana.</p>
+          <h2 class="sombra-neg" style="margin-top:12px">La comida del equipo, resuelta</h2>
+          <p>Desayuno, almuerzo y cena para el personal alojado, bases y oficinas. Las prepara Franz y Peppone en sus locales, con producción propia, y el menú rota cada semana.</p>
           <div class="facts">
             <div><b>Hechas en el día</b><span>Con menú rotativo semanal.</span></div>
-            <div><b>Entrega o retiro</b><span>En el horario que acordemos o en el local.</span></div>
+            <div><b>Entrega o retiro</b><span>En el horario que acordemos o en el local de Añelo.</span></div>
             <div><b>Cerca de la operación</b><span>Locales en Añelo, San Patricio del Chañar y Rincón de los Sauces.</span></div>
             <div><b>Respaldo de la red</b><span>Si un local tiene una demanda puntual, otro cubre el servicio.</span></div>
           </div>
@@ -405,71 +500,48 @@ footer .brand .wm span{color:var(--sand)}
           <div class="swipe">Deslizá para ver más fotos →</div>
         </div>
       </div>
-
       <div class="mods">
         <div class="mod"><div class="eyebrow">Modalidad</div><h3>Premium</h3><p>Desayuno a elección, plato principal con opciones de carta, bebida de 500 cc y postre.</p></div>
         <div class="mod"><div class="eyebrow">Modalidad</div><h3>Tradicional</h3><p>Desayuno básico, sugerencia del día u opción saludable y bebida de 500 cc.</p></div>
         <div class="mod"><div class="eyebrow">Adicional</div><h3>Desayuno suelto</h3><p>Infusión, medialunas o tostadas y jugo o agua. Solo o junto a la vianda.</p></div>
       </div>
-
-      <div class="empresa">
-        <div>
-          <h3>Cuenta corriente</h3>
-          <ul>
-            <li>Vouchers de consumo para tus empleados.</li>
-            <li>Comen en cualquier local de la red, sin restricción de horario.</li>
-            <li>Una sola Factura A a fin de mes con todos los consumos.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Control de consumos</h3>
-          <ul>
-            <li>Una plataforma propia registra las viandas de cada trabajador.</li>
-            <li>Ves los consumos de tu equipo casi en tiempo real.</li>
-            <li>Cada factura llega con el detalle que la respalda.</li>
-          </ul>
-        </div>
-      </div>
     </div>
   </section>
 
-  <section id="red">
-    <div class="wrap">
+  <section id="preguntas">
+    <div class="wrap faq-wrap">
       <div class="sec-head">
         <div>
-          <div class="eyebrow">Red Franz y Peppone</div>
-          <h2>10 ciudades, un solo convenio</h2>
-          <p>Con la cuenta corriente, tu equipo puede comer en cualquiera de los locales.</p>
+          <div class="eyebrow">Preguntas frecuentes</div>
+          <h2>Lo que siempre nos preguntan</h2>
+          <p>¿No está tu duda? Escribinos por WhatsApp.</p>
         </div>
       </div>
-      <div class="red">
-        <div class="here"><b>Añelo</b><p>Franz y Peppone · Milanesas &amp; Cía<br><strong>+ Alojamiento Austra Housing</strong></p></div>
-        <div><b>Neuquén Capital</b><small>6 locales</small><p>Franz y Peppone Centro · El Patio de Franz · Franz y Peppone Express · Franz y Peppone Pomona · Paseo de la Patagonia: Franz y Peppone Market y Milanesas &amp; Cía</p></div>
-        <div><b>San Patricio del Chañar</b><p>Franz y Peppone</p></div>
-        <div><b>Rincón de los Sauces</b><p>Las Moras · Land Express</p></div>
-        <div><b>Centenario</b><p>Franz y Peppone</p></div>
-        <div><b>Cinco Saltos</b><small>Río Negro</small><p>Franz y Peppone</p></div>
-        <div><b>Fernández Oro</b><small>Río Negro</small><p>Franz y Peppone</p></div>
-        <div><b>Comodoro Rivadavia</b><small>Chubut</small><p>Patio Food Hall · 8 puntos de venta</p></div>
-        <div><b>Río Gallegos</b><small>Santa Cruz</small><p>MOMA Food Hall · 6 puntos de venta</p></div>
-        <div><b>San Fernando</b><small>Buenos Aires</small><p>Franz y Peppone</p></div>
+      <div class="faq">
+        <details><summary>¿El precio incluye la luz?</summary><p>No. La luz se paga aparte, a fin de mes, según el consumo de cada unidad.</p></details>
+        <details><summary>¿Tienen internet?</summary><p>Las Casitas 1 y 2 tienen wifi Starlink y Catalinas 9 tiene internet. Los departamentos de la Meseta no tienen internet.</p></details>
+        <details><summary>¿Cómo se paga?</summary><p>El alquiler se paga por mes, del 1 al 10 de cada mes. Si el equipo entra a mitad de mes, se cobra la parte proporcional. La luz se paga a fin de mes, según el consumo.</p></details>
+        <details><summary>¿Cómo es el contrato?</summary><p>Es un contrato de alquiler mensual que se firma online con firma digital. Como la luz se paga a fin de mes, pedimos una garantía o un pagaré firmado.</p></details>
+        <details><summary>¿Cuántas personas entran por unidad?</summary><p>Depende del complejo: de 2 a 4 personas, con camas individuales, una por persona. Cada ficha indica la capacidad.</p></details>
+        <details><summary>¿Qué servicios se pueden sumar?</summary><p>Limpieza, recambio de ropa de cama y viandas de Franz y Peppone. Son opcionales y se cotizan aparte.</p></details>
+        <details><summary>¿Tienen estacionamiento?</summary><p>Sí, todos los complejos tienen estacionamiento.</p></details>
       </div>
     </div>
   </section>
 
-  <section id="contacto" class="navy">
+  <section id="contacto" class="oscuro">
     <div class="wrap contact">
       <div class="side">
         <div class="eyebrow">Contacto comercial</div>
         <div class="phone tab" id="phone">11 2388-3373</div>
         <a class="mail" href="mailto:austrahousing@gmail.com">austrahousing@gmail.com</a>
         <div class="acts">
-          <a class="btn wa" href="https://wa.me/5491123883373" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Escribir por WhatsApp</a>
+          <a class="btn wa" href="https://wa.me/5491123883373" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a>
           <button class="btn ghost" type="button" id="copy">Copiar</button>
         </div>
-        <p style="margin-top:20px;max-width:44ch">Contanos cuántas personas son, desde cuándo y si necesitan viandas. Te respondemos con la disponibilidad.</p>
+        <p style="margin-top:22px;max-width:44ch">Contanos cuántas personas son, desde cuándo y si necesitan viandas. Te respondemos con la disponibilidad.</p>
       </div>
-      <form id="consulta" novalidate>
+      <form class="cform" id="consulta" novalidate>
         <fieldset>
           <legend>Me interesa</legend>
           <label class="seg"><input type="radio" name="interes" id="i-aloj" value="alojamiento" checked><span>Alojamiento</span></label>
@@ -480,12 +552,12 @@ footer .brand .wm span{color:var(--sand)}
         <label>Empresa<input id="f-empresa" autocomplete="organization"></label>
         <div class="two">
           <label>Personas<input id="f-personas" type="number" min="1" inputmode="numeric"></label>
-          <label>Desde<input id="f-desde" placeholder="Ej.: 1/11"></label>
+          <label>Desde<input id="f-desde" placeholder="Ej.: 1/2"></label>
         </div>
-        <label>Complejo<select id="f-complejo"><option value="">Cualquiera con disponibilidad</option></select></label>
+        <label>Complejo<select id="f-complejo"><option value="">Cualquiera con lugar</option></select></label>
         <label>Comentario<textarea id="f-msg" placeholder="Cantidad de meses, turnos, tipo de vianda…"></textarea></label>
         <div class="form-foot">
-          <a class="btn wa" id="send" href="https://wa.me/5491123883373" target="_blank" rel="noopener">Enviar consulta por WhatsApp</a>
+          <a class="btn wa" id="send" href="https://wa.me/5491123883373" target="_blank" rel="noopener">Enviar por WhatsApp</a>
           <small>Se abre WhatsApp con tu mensaje armado.</small>
         </div>
       </form>
@@ -495,14 +567,14 @@ footer .brand .wm span{color:var(--sand)}
 
 <footer>
   <div class="wrap">
-    <span class="brand"><svg viewBox="0 0 395 300"><use href="#mark"/></svg><span class="wm"><b>AUSTRA</b><span>HOUSING</span></span></span>
-    <span>Alojamiento corporativo en Añelo · Viandas por Franz y Peppone<br>11 2388-3373 · austrahousing@gmail.com</span>
+    <img src="img/logo-housing-white.png" alt="Austra Housing">
+    <span>Alojamiento corporativo en Añelo · Grupo Austra, desde 1989<br>Viandas: Franz y Peppone por Grupo Austra</span>
   </div>
 </footer>
 
 <div class="mbar">
   <a class="btn wa" href="https://wa.me/5491123883373" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>WhatsApp 11 2388-3373</a>
-  <a class="btn ghost" href="#alojamientos" style="color:var(--ivory);box-shadow:inset 0 0 0 1.5px rgba(244,243,239,.45)">Deptos</a>
+  <a class="btn ghost" href="#armador">Consultar</a>
 </div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Galería de fotos">
@@ -515,55 +587,60 @@ footer .brand .wm span{color:var(--sand)}
 
 <script>
 const BASE_SERV=["Limpieza","Recambio de ropa de cama","Servicio de viandas"];
-/* ===== PARA ACTUALIZAR LA DISPONIBILIDAD =====
-   Buscá el complejo y cambiá cada depto:  libre:true  = Libre   ·   libre:false = Alquilado
-   El cuadro de arriba y los contadores se actualizan solos. */
+/* ===== PARA ACTUALIZAR LA DISPONIBILIDAD Y LOS PRECIOS =====
+   Disponibilidad: cambiá cada depto  libre:true = Libre   ·   libre:false = Alquilado
+   Precio: cambiá el número de monto, sin puntos ni $ (ej.: 1450000)
+   El cuadro de arriba, los contadores y el armador de consulta se actualizan solos. */
+const MAPAS={meseta:"https://maps.app.goo.gl/1rHoPhoGjZLHoJ229",casitas:"https://maps.app.goo.gl/VFS3tULBQmrCKyC58",catalinas:"https://maps.app.goo.gl/R22uv2gdkttB8DT8A"};
 const COMPLEJOS=[
-  { id:"mgrande", nombre:"Meseta Grande", zona:"La Meseta", z:"meseta",
-    m2:60, pax:4, dorm:2, banos:2, cover:0,
+  { id:"mgrande", mapa:MAPAS.meseta, nombre:"Meseta Grande", zona:"La Meseta", z:"meseta",
+    m2:60, pax:4, dorm:2, banos:2,
     precios:[{monto:1300000}],
     unidad:["60 m² cubiertos","2 dormitorios","2 baños","Cocina y comedor integrados al living","Amplios placares","Espacio exterior con estacionamiento","Aire acondicionado frío-calor en los tres ambientes"],
-    internet:"Sí",
+    internet:"No",
     deptos:[ {n:1, libre:false}, {n:2, libre:false} ],
     alts:["Frente del complejo","Baño","Cocina","Ambiente principal","Interior","Interior"] },
-  { id:"mchica", nombre:"Meseta Chica", zona:"La Meseta", z:"meseta",
-    m2:30, pax:2, dorm:1, banos:1, cover:0,
-    precios:[{monto:850000}],
+  { id:"mchica", mapa:MAPAS.meseta, nombre:"Meseta Chica", zona:"La Meseta", z:"meseta",
+    m2:30, pax:2, dorm:1, banos:1,
+    precios:[{monto:750000}],
     unidad:["30 m² cubiertos","Cocina, comedor y dormitorio","Baño","Aire acondicionado frío-calor"],
-    internet:"Sí",
+    internet:"No",
     deptos:[ {n:1, libre:false}, {n:2, libre:true} ],
     alts:["Frente del complejo","Exterior y estacionamiento","Comedor","Dormitorio con dos camas","Cocina","Baño"] },
-  { id:"casitas1", nombre:"Las Casitas 1", zona:"Casco viejo", z:"casco",
-    m2:50, pax:4, dorm:2, banos:2, cover:0,
-    precios:[{monto:1900000}],
+  { id:"casitas1", mapa:MAPAS.casitas, nombre:"Las Casitas 1", zona:"Casco viejo", z:"casco",
+    m2:50, pax:4, dorm:2, banos:2,
+    precios:[{monto:1850000}],
     unidad:["50 m² cubiertos","2 dormitorios","2 baños","Cocina y comedor integrados al living","Placares","Espacio exterior con estacionamiento","Aire acondicionado frío-calor en los tres ambientes"],
     internet:"Starlink",
     deptos:[ {n:1, libre:false}, {n:2, libre:false}, {n:3, libre:false}, {n:4, libre:false} ],
     alts:["Frente del complejo","Lateral del complejo","Living comedor","Cocina comedor","Dormitorio","Baño"] },
-  { id:"casitas2", nombre:"Las Casitas 2", zona:"Casco viejo", z:"casco",
-    m2:50, pax:4, dorm:2, banos:2, cover:0,
-    precios:[{monto:1900000}],
+  { id:"casitas2", mapa:MAPAS.casitas, nombre:"Las Casitas 2", zona:"Casco viejo", z:"casco",
+    m2:50, pax:4, dorm:2, banos:2,
+    precios:[{monto:1850000}],
     unidad:["50 m² cubiertos","2 dormitorios","2 baños","Cocina y comedor integrados al living","Espacio exterior con estacionamiento","Aire acondicionado frío-calor en los tres ambientes"],
     internet:"Starlink",
-    deptos:[ {n:5, libre:false}, {n:6, libre:false}, {n:7, libre:false}, {n:8, libre:false}, {n:9, libre:false} ],
+    deptos:[ {n:5, libre:false}, {n:6, libre:false}, {n:7, libre:false}, {n:8, libre:true}, {n:9, libre:false} ],
     alts:["Frente del complejo","Puerta de entrada","Cocina","Living comedor","Dormitorio","Baño"] },
-  { id:"catalinas", nombre:"Catalinas 9", zona:"Casco viejo", z:"casco",
-    m2:47, pax:"3–4", dorm:1, banos:2, cover:0,
-    precios:[{monto:1500000,t:"Depto para 3 personas"},{monto:1800000,t:"Depto para 4 personas"}],
+  { id:"catalinas", mapa:MAPAS.catalinas, nombre:"Catalinas 9", zona:"Casco viejo", z:"casco",
+    m2:47, pax:"3–4", dorm:1, banos:2,
+    precios:[{monto:1400000, pax:3, t:"Depto para 3 personas"}, {monto:1700000, pax:4, t:"Depto para 4 personas"}],
     unidad:["47 m² cubiertos","1 dormitorio","2 baños","Sector de ducha y lavabos independiente","Cocina y comedor integrados al living","Espacio exterior con estacionamiento","Aire acondicionado frío-calor en los dos ambientes"],
     nota:"Dos departamentos para 4 personas (4 camas) y dos para 3 personas (3 camas).",
     internet:"Sí",
-    deptos:[ {n:1, libre:false, pax:4}, {n:2, libre:false, pax:4}, {n:3, libre:false, pax:3}, {n:4, libre:true, pax:3} ],
+    deptos:[ {n:1, libre:false, pax:3}, {n:2, libre:false, pax:3}, {n:3, libre:false, pax:4}, {n:4, libre:false, pax:4} ],
     alts:["Frente del complejo","Living comedor","Cocina comedor","Dormitorio con cuatro camas","Baño","Patio exterior"] },
 ];
-COMPLEJOS.forEach(c=>{ c.fotos=[1,2,3,4,5,6].map(i=>`img/${c.id}-${i}.jpg`); c.libres=c.deptos.filter(d=>d.libre).length;
-  c.fotos=[c.fotos[c.cover],...c.fotos.filter((_,i)=>i!==c.cover)]; c.alts=[c.alts[c.cover],...c.alts.filter((_,i)=>i!==c.cover)]; });
+COMPLEJOS.forEach(c=>{ c.fotos=[1,2,3,4,5,6].map(i=>`img/${c.id}-${i}.jpg`); c.libres=c.deptos.filter(d=>d.libre).length; });
 
 const WA="5491123883373";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
 const money=n=>"$"+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,".");
 const desde=c=>Math.min(...c.precios.map(p=>p.monto));
+const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6Z" fill="currentColor"/></svg>';
+/* Origen de la visita (QR de tarjeta, folleto, etc.): austrahousing.com.ar/?o=tarjeta */
+let ORIGEN=""; try{ ORIGEN=(new URLSearchParams(location.search).get("o")||"").replace(/[^a-z0-9-]/gi,"").slice(0,30); }catch(e){}
+const firmaOrigen=()=>ORIGEN?`\n(Llegué por: ${ORIGEN})`:"";
 
 /* Tablero */
 const total=COMPLEJOS.reduce((a,c)=>a+c.deptos.length,0), libres=COMPLEJOS.reduce((a,c)=>a+c.libres,0);
@@ -577,7 +654,7 @@ function ficha(c){
   const est=c.libres?`<span class="estado free">${c.libres} libre${c.libres>1?'s':''}</span>`:`<span class="estado busy">Completo</span>`;
   const deps=c.deptos.map(d=>`<span class="u ${d.libre?'free':''}"><i class="dot ${d.libre?'free':'busy'}">${d.n}</i>${d.pax?d.pax+' pers. · ':''}${d.libre?'Libre':'Alquilado'}</span>`).join("");
   const precios=c.precios.map(p=>`<div class="prow"><span class="p tab">${money(p.monto)}<small>/mes</small></span>${p.t?`<span class="t">${p.t}</span>`:''}</div>`).join("");
-  const cta=c.libres?`<a class="btn" href="#contacto" data-pick="${c.id}">Consultar por ${esc(c.nombre)}</a>`
+  const cta=c.libres?`<a class="btn cobre" href="#contacto" data-pick="${c.id}">Consultar por ${esc(c.nombre)}</a>`
                     :`<a class="btn ghost" href="#contacto" data-pick="${c.id}">Avisarme cuando se libere</a>`;
   return `<article class="ficha" id="c-${c.id}" data-z="${c.z}" data-libre="${c.libres?1:0}">
     <div class="car">
@@ -590,7 +667,7 @@ function ficha(c){
     </div>
     <div class="info">
       <div class="info-top">
-        <div><h3>${c.nombre}</h3><div class="zona">${c.zona}, Añelo</div></div>
+        <div><h3>${c.nombre}</h3><div class="zona">${c.zona}, Añelo · <a class="maplink" href="${c.mapa}" target="_blank" rel="noopener">Ver en Google Maps</a></div></div>
         ${est}
       </div>
       <div class="precio">${precios}<span class="luz">Alquiler mensual. La luz se paga aparte.</span></div>
@@ -600,8 +677,8 @@ function ficha(c){
         <div><b>${c.dorm}</b><span>dorm.</span></div>
         <div><b>${c.banos}</b><span>${c.banos>1?'baños':'baño'}</span></div>
       </div>
-      ${c.nota?`<p style="margin:0;font-size:14.5px;color:var(--muted)">${c.nota}</p>`:""}
-      <div><h4 class="lbl">Departamentos</h4><div class="unidades">${deps}</div></div>
+      ${c.nota?`<p style="margin:0;font-size:14px;color:var(--suave)">${c.nota}</p>`:""}
+      <div><h4 class="lbl">Unidades</h4><div class="unidades">${deps}</div></div>
       <details class="esp">
         <summary>Ver especificaciones</summary>
         <div class="cols">
@@ -610,8 +687,8 @@ function ficha(c){
             <h4 class="lbl">Servicios opcionales</h4><ul>${BASE_SERV.map(s=>`<li>${s}</li>`).join("")}</ul>
             <h4 class="lbl" style="margin-top:16px">Información técnica</h4>
             <dl class="tec">
-              <dt>Red de agua</dt><dd>Sí</dd><dt>Cloaca</dt><dd>Biodigestor</dd><dt>Electricidad</dt><dd>Sí</dd><dt>Gas</dt><dd>No</dd>
-              <dt>Internet</dt><dd ${c.internet!=="Sí"?'class="highlight"':''}>${c.internet==="Sí"?"Sí":"Wifi Starlink"}</dd><dt>Estacionamiento</dt><dd>Sí</dd>
+              <dt>Red de agua</dt><dd>Sí</dd><dt>Cloaca</dt><dd>Biodigestor</dd><dt>Electricidad</dt><dd>Sí</dd>
+              <dt>Internet</dt><dd>${c.internet==="Starlink"?"Wifi Starlink":c.internet}</dd><dt>Estacionamiento</dt><dd>Sí</dd>
             </dl>
           </div>
         </div>
@@ -639,6 +716,53 @@ document.querySelectorAll(".chip[data-f]").forEach(ch=>ch.addEventListener("clic
   const f=ch.dataset.f;
   document.querySelectorAll(".ficha").forEach(a=>{ a.hidden=!(f==="todos"||(f==="libre"&&a.dataset.libre==="1")||a.dataset.z===f); });
 }));
+
+/* Armador de consulta: busca la combinación más barata de unidades libres que alcance para el equipo */
+const UNIDADES=[];
+COMPLEJOS.forEach(c=>c.deptos.forEach(d=>{ if(!d.libre) return;
+  const pax=d.pax||c.pax; const pr=(c.precios.find(p=>p.pax===pax)||c.precios[0]).monto;
+  UNIDADES.push({complejo:c.nombre,n:d.n,pax:+pax,precio:pr});
+}));
+const CAPACIDAD=UNIDADES.reduce((a,u)=>a+u.pax,0);
+function mejorCombinacion(personas){
+  let best=null; const N=UNIDADES.length;
+  for(let m=1;m<(1<<N);m++){ let cap=0,cost=0,cnt=0;
+    for(let i=0;i<N;i++) if(m&(1<<i)){cap+=UNIDADES[i].pax;cost+=UNIDADES[i].precio;cnt++;}
+    if(cap>=personas && (!best || cost<best.cost || (cost===best.cost && cnt<best.cnt))) best={m,cost,cnt,cap};
+  }
+  return best?UNIDADES.filter((_,i)=>best.m&(1<<i)):null;
+}
+let personas=4, combo=null;
+function armar(){
+  $("#p-val").textContent=personas;
+  combo=mejorCombinacion(personas);
+  const vi=document.querySelector('input[name="vi"]:checked').value;
+  const viTxt=vi==="no"?"":`<p class="res-nota"><b>Viandas ${vi}:</b> te pasamos el precio según la cantidad de personas y la frecuencia.</p>`;
+  if(!UNIDADES.length){
+    $("#res").innerHTML=`<p class="aviso">Hoy los 5 complejos están completos. Escribinos igual: se liberan unidades seguido y te avisamos primero.</p>${viTxt}`;
+  } else if(!combo){
+    $("#res").innerHTML=`<p class="aviso">Hoy tenemos lugar para <b>${CAPACIDAD} ${CAPACIDAD>1?'personas':'persona'}</b>. Para ${personas} escribinos: te armamos una opción con las próximas unidades que se liberen.</p>
+      <ul class="res-list">${UNIDADES.map(u=>`<li><span><b>${u.complejo}</b> · unidad ${u.n} · ${u.pax} pers.</span><span class="tab">${money(u.precio)}</span></li>`).join("")}</ul>${viTxt}`;
+  } else {
+    const tot=combo.reduce((a,u)=>a+u.precio,0), cap=combo.reduce((a,u)=>a+u.pax,0);
+    $("#res").innerHTML=`<div class="res-total tab">${money(tot)}<small>/mes + luz</small></div>
+      <ul class="res-list">${combo.map(u=>`<li><span><b>${u.complejo}</b> · unidad ${u.n} · ${u.pax} pers.</span><span class="tab">${money(u.precio)}</span></li>`).join("")}</ul>
+      <p class="res-nota">Lugar para ${cap} ${cap>1?'personas':'persona'}. Precio de alquiler según disponibilidad de hoy.</p>${viTxt}`;
+  }
+  const v=id=>$(id).value.trim();
+  const L=[`Hola, quiero consultar por alojamiento en Añelo para ${personas} ${personas>1?'personas':'persona'}.`];
+  if(v("#a-empresa")) L.push(`Empresa: ${v("#a-empresa")}`);
+  if(v("#a-desde")) L.push(`Desde: ${v("#a-desde")}`);
+  L.push(`Meses: ${$("#a-meses").value}`);
+  if(combo) L.push(`Opción de la web: ${combo.map(u=>`${u.complejo} unidad ${u.n}`).join(", ")} (${money(combo.reduce((a,u)=>a+u.precio,0))}/mes + luz)`);
+  if(vi!=="no") L.push(`Viandas: ${vi}`);
+  $("#a-send").href=`https://wa.me/${WA}?text=${encodeURIComponent(L.join("\n")+firmaOrigen())}`;
+}
+$("#p-menos").addEventListener("click",()=>{ if(personas>1){personas--;armar();} });
+$("#p-mas").addEventListener("click",()=>{ if(personas<40){personas++;armar();} });
+$("#arm").addEventListener("input",armar); $("#arm").addEventListener("change",armar);
+$("#arm").addEventListener("submit",e=>e.preventDefault());
+armar();
 
 /* Viandas */
 const VI_ALT="Plato de Franz y Peppone";
@@ -686,12 +810,13 @@ function buildMsg(){
   if(v("#f-desde"))lines.push(`Desde: ${v("#f-desde")}`);
   if(interes!=="viandas"&&v("#f-complejo"))lines.push(`Complejo: ${v("#f-complejo")}`);
   if(v("#f-msg"))lines.push(v("#f-msg"));
-  $("#send").href=`https://wa.me/${WA}?text=${encodeURIComponent(lines.join("\n"))}`;
+  $("#send").href=`https://wa.me/${WA}?text=${encodeURIComponent(lines.join("\n")+firmaOrigen())}`;
 }
 $("#consulta").addEventListener("input",buildMsg);
 $("#consulta").addEventListener("change",buildMsg);
 $("#consulta").addEventListener("submit",e=>e.preventDefault());
 buildMsg();
+if(ORIGEN){ document.querySelectorAll('.mbar a.wa, .side a.wa').forEach(a=>a.href=`https://wa.me/${WA}?text=${encodeURIComponent("Hola, quiero consultar por alojamiento en Añelo."+firmaOrigen())}`); }
 
 $("#copy").addEventListener("click",()=>{
   const b=$("#copy");
@@ -700,5 +825,6 @@ $("#copy").addEventListener("click",()=>{
   try{navigator.clipboard.writeText("11 2388-3373").then(done,pick);}catch(e){pick();}
 });
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
