@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Austra Housing · Alojamiento para empresas en Añelo</title>
-<meta name="claude:search" content="Sitio web de Austra Housing con cinco complejos de alquiler mensual para empresas en Añelo. Muestra disponibilidad por departamento, precios, fotos, un armador de consulta que calcula el costo mensual y arma el mensaje de WhatsApp, ubicación de cada complejo y preguntas frecuentes. Estética sobria en negro, hueso y cobre.">
+<meta name="claude:search" content="Sitio web de Austra Housing con cinco complejos de alquiler mensual para empresas en Añelo. Muestra disponibilidad por departamento, precios, fotos, ubicación de cada complejo y preguntas frecuentes. Estética sobria en negro, hueso y cobre.">
 <meta name="description" content="Departamentos y casas equipados para el personal de tu empresa en Añelo, Neuquén. Alquiler mensual, 5 complejos, limpieza y viandas opcionales. Grupo Austra.">
 <meta name="theme-color" content="#111111">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAACVUlEQVR4Xu2VvUvzUBTGk9ybq5PQ1iEoBFyMLV0jHZwEySpO/gFODt3qEErHDrVL9w7FdikIDtLFRYd26VYqSFaVQKfaTA3JvUfs5U38aExB+i7623K5OR/PeU4iJhIJYZlIywz+xl+CWH6DRNIMQRB0XW+324ZhcFkQQrH6xLsIY8xmnJ6eXl5eHhwcNBoN0zQJIZTSRXKIUYsmzmCMbW1tlctlXngQtN/vFwqF4XDIm2OMRXUzf8gIIQBgjB0dHXU6HcMwKKUAwM8ppbu7u9fX1ycnJ7w/jPGiCURRRAhRSpPJZK1Wq9friqLwwkVRFITwwtraWqVSubi4UFXV932M8c7ODm/oPR8kkiQJZuzt7Z2fn2uaxhjjWn0tkLeIELJt++zszLIsQohlWZ8UCxMihHizpmleXV1pmkYplSRpbvSgFc/zNjY2isXi+vr6w8PD12GE2lFKM5lMtVrN5XJBdbFG5Da7vb0dDAb7+/sY45ubmw9vJf6Rz+fH4zEA+L7PGONafQ+/5jjO4eGhqqpPT08AYJpmEPPNosHD/f09ALiuy42xCLyUbrer6/rd3R3v+/Hx8X2CUCLXdQVBIITEyhLAF211dbXVam1vb/PB8DgBYYJSqZRKpb5ZmUinSxLGeDqd8o/KZDKJtOkyCDs4Pj7e3Nz0fT/Kl7EAgCzLo9Go2WwGl8NF6/V66XQ6Nkostm1ns9k5M3Acx/M8AAjWHQCidvjTOb/J1/7l5WX+kAkhsizHFhjLysrK/AS2bSuK8vMZPD8//1cX/Yaf/g/5kyiWVzhYd8BihbXnAAAAAElFTkSuQmCC">
@@ -388,7 +388,7 @@ footer img{height:56px;width:auto}
       <a href="#viandas">Viandas</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="btn cobre" href="#armador">Consultar</a>
+    <a class="btn cobre" href="#contacto">Consultar</a>
   </div>
 </header>
 
@@ -400,7 +400,7 @@ footer img{height:56px;width:auto}
       <h1>Alojamiento para empresas en Añelo</h1>
       <p class="lede">Casas y departamentos equipados para el personal de tu empresa, con alquiler mensual. Limpieza, ropa de cama y viandas, si las necesitás.</p>
       <div class="ctas">
-          <a class="btn cobre" href="#armador">Armá tu consulta</a>
+          <a class="btn cobre" href="#contacto">Consultar</a>
           <a class="btn ghost" href="#alojamientos">Ver alojamientos</a>
         </div>
     </div>
@@ -448,46 +448,6 @@ footer img{height:56px;width:auto}
         </div>
       </div>
       <div class="complejos" id="complejos"></div>
-    </div>
-  </section>
-
-  <section id="armador" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="eyebrow">Armá tu consulta</div>
-          <h2>¿Cuántas personas son?</h2>
-          <p>Te mostramos qué tenemos libre hoy para tu equipo y cuánto sale por mes. Después nos mandás todo armado por WhatsApp.</p>
-        </div>
-      </div>
-      <div class="armador">
-        <form class="arm-form" id="arm" novalidate>
-          <div>
-            <div class="lbl" id="lbl-pers">Personas</div>
-            <div class="stepper" role="group" aria-labelledby="lbl-pers">
-              <button type="button" id="p-menos" aria-label="Una persona menos">−</button>
-              <output id="p-val" aria-live="polite">4</output>
-              <button type="button" id="p-mas" aria-label="Una persona más">+</button>
-            </div>
-          </div>
-          <div class="two">
-            <label>Desde<input id="a-desde" placeholder="Ej.: 1/2"></label>
-            <label>Meses<select id="a-meses"><option>1</option><option>2</option><option selected>3</option><option>6</option><option>12</option><option value="más de 12">Más de 12</option></select></label>
-          </div>
-          <fieldset>
-            <legend>Viandas</legend>
-            <label class="seg"><input type="radio" name="vi" value="no" checked><span>No</span></label>
-            <label class="seg"><input type="radio" name="vi" value="Premium"><span>Premium</span></label>
-            <label class="seg"><input type="radio" name="vi" value="Tradicional"><span>Tradicional</span></label>
-          </fieldset>
-          <label>Empresa<input id="a-empresa" autocomplete="organization"></label>
-        </form>
-        <div class="arm-res" aria-live="polite">
-          <div class="lbl">Lo que te podemos ofrecer hoy</div>
-          <div id="res"></div>
-          <a class="btn wa" id="a-send" href="https://wa.me/5491123883373" target="_blank" rel="noopener">Enviar consulta por WhatsApp</a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -617,7 +577,7 @@ footer img{height:56px;width:auto}
 
 <div class="mbar">
   <a class="btn wa" href="https://wa.me/5491123883373" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>WhatsApp 11 2388-3373</a>
-  <a class="btn ghost" href="#armador">Consultar</a>
+  <a class="btn ghost" href="#contacto">Consultar</a>
 </div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Galería de fotos">
@@ -633,7 +593,7 @@ const BASE_SERV=["Limpieza","Recambio de ropa de cama","Servicio de viandas"];
 /* ===== PARA ACTUALIZAR LA DISPONIBILIDAD Y LOS PRECIOS =====
    Disponibilidad: cambiá cada depto  libre:true = Libre   ·   libre:false = Alquilado
    Precio: cambiá el número de monto, sin puntos ni $ (ej.: 1450000)
-   El cuadro de arriba, los contadores y el armador de consulta se actualizan solos. */
+   El cuadro de arriba, los contadores se actualizan solos. */
 const MAPAS={meseta:"https://maps.app.goo.gl/1rHoPhoGjZLHoJ229",casitas:"https://maps.app.goo.gl/VFS3tULBQmrCKyC58",catalinas:"https://maps.app.goo.gl/R22uv2gdkttB8DT8A"};
 /* El orden de esta lista es el orden en que aparecen en la web (primero los mejores). */
 const COMPLEJOS=[
@@ -760,53 +720,6 @@ document.querySelectorAll(".chip[data-f]").forEach(ch=>ch.addEventListener("clic
   const f=ch.dataset.f;
   document.querySelectorAll(".ficha").forEach(a=>{ a.hidden=!(f==="todos"||(f==="libre"&&a.dataset.libre==="1")||a.dataset.z===f); });
 }));
-
-/* Armador de consulta: busca la combinación más barata de unidades libres que alcance para el equipo */
-const UNIDADES=[];
-COMPLEJOS.forEach(c=>c.deptos.forEach(d=>{ if(!d.libre) return;
-  const pax=d.pax||c.pax; const pr=(c.precios.find(p=>p.pax===pax)||c.precios[0]).monto;
-  UNIDADES.push({complejo:c.nombre,n:d.n,pax:+pax,precio:pr});
-}));
-const CAPACIDAD=UNIDADES.reduce((a,u)=>a+u.pax,0);
-function mejorCombinacion(personas){
-  let best=null; const N=UNIDADES.length;
-  for(let m=1;m<(1<<N);m++){ let cap=0,cost=0,cnt=0;
-    for(let i=0;i<N;i++) if(m&(1<<i)){cap+=UNIDADES[i].pax;cost+=UNIDADES[i].precio;cnt++;}
-    if(cap>=personas && (!best || cost<best.cost || (cost===best.cost && cnt<best.cnt))) best={m,cost,cnt,cap};
-  }
-  return best?UNIDADES.filter((_,i)=>best.m&(1<<i)):null;
-}
-let personas=4, combo=null;
-function armar(){
-  $("#p-val").textContent=personas;
-  combo=mejorCombinacion(personas);
-  const vi=document.querySelector('input[name="vi"]:checked').value;
-  const viTxt=vi==="no"?"":`<p class="res-nota"><b>Viandas ${vi}:</b> te pasamos el precio según la cantidad de personas y la frecuencia.</p>`;
-  if(!UNIDADES.length){
-    $("#res").innerHTML=`<p class="aviso">Hoy los 5 complejos están completos. Escribinos igual: se liberan unidades seguido y te avisamos primero.</p>${viTxt}`;
-  } else if(!combo){
-    $("#res").innerHTML=`<p class="aviso">Hoy tenemos lugar para <b>${CAPACIDAD} ${CAPACIDAD>1?'personas':'persona'}</b>. Para ${personas} escribinos: te armamos una opción con las próximas unidades que se liberen.</p>
-      <ul class="res-list">${UNIDADES.map(u=>`<li><span><b>${u.complejo}</b> · unidad ${u.n} · ${u.pax} pers.</span><span class="tab">${money(u.precio)}</span></li>`).join("")}</ul>${viTxt}`;
-  } else {
-    const tot=combo.reduce((a,u)=>a+u.precio,0), cap=combo.reduce((a,u)=>a+u.pax,0);
-    $("#res").innerHTML=`<div class="res-total tab">${money(tot)}<small>/mes + luz</small></div>
-      <ul class="res-list">${combo.map(u=>`<li><span><b>${u.complejo}</b> · unidad ${u.n} · ${u.pax} pers.</span><span class="tab">${money(u.precio)}</span></li>`).join("")}</ul>
-      <p class="res-nota">Lugar para ${cap} ${cap>1?'personas':'persona'}. Precio de alquiler según disponibilidad de hoy.</p>${viTxt}`;
-  }
-  const v=id=>$(id).value.trim();
-  const L=[`Hola, quiero consultar por alojamiento en Añelo para ${personas} ${personas>1?'personas':'persona'}.`];
-  if(v("#a-empresa")) L.push(`Empresa: ${v("#a-empresa")}`);
-  if(v("#a-desde")) L.push(`Desde: ${v("#a-desde")}`);
-  L.push(`Meses: ${$("#a-meses").value}`);
-  if(combo) L.push(`Opción de la web: ${combo.map(u=>`${u.complejo} unidad ${u.n}`).join(", ")} (${money(combo.reduce((a,u)=>a+u.precio,0))}/mes + luz)`);
-  if(vi!=="no") L.push(`Viandas: ${vi}`);
-  $("#a-send").href=`https://wa.me/${WA}?text=${encodeURIComponent(L.join("\n")+firmaOrigen())}`;
-}
-$("#p-menos").addEventListener("click",()=>{ if(personas>1){personas--;armar();} });
-$("#p-mas").addEventListener("click",()=>{ if(personas<40){personas++;armar();} });
-$("#arm").addEventListener("input",armar); $("#arm").addEventListener("change",armar);
-$("#arm").addEventListener("submit",e=>e.preventDefault());
-armar();
 
 /* Viandas */
 const VI_ALT="Plato de Franz y Peppone";
